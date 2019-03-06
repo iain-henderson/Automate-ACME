@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>New item</key>
+		<string></string>
+	</dict>
+	<key>Label</key>
+	<string>net.rearviewofagenius.benzaiten.issue-certificate</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/var/home/admin/.acme.sh/acme.sh</string>
+		<string>--toPkcs</string>
+		<string>--domain</string>
+		<string>benzaiten.rearviewofagenius.net</string>
+		<string>--password</string>
+		<string>8bf08d4ad42a797fb5f315e760980a2f77a89d5d2ea6a0b49311ce0674952c38</string>
+	</array>
+	<key>UserName</key>
+	<string>admin</string>
+	<key>WatchPaths</key>
+	<array>
+		<string>/var/home/admin/.acme.sh/benzaiten.rearviewofagenius.net/benzaiten.rearviewofagenius.net.cer</string>
+	</array>
+	<key>WorkingDirectory</key>
+	<string>/var/home/admin</string>
+</dict>
+</plist>
