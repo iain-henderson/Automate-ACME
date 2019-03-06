@@ -8,7 +8,7 @@
 		<string></string>
 	</dict>
 	<key>Label</key>
-	<string>net.rearviewofagenius.benzaiten.issue-certificate</string>
+	<string>net.rearviewofagenius.benzaiten.convert-certificate</string>
 	<key>ProgramArguments</key>
 	<array>
 		<string>/var/home/admin/.acme.sh/acme.sh</string>

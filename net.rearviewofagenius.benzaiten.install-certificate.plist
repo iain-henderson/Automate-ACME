@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>Label</key>
-	<string>net.rearviewofagenius.benzaiten.issue-certificate</string>
+	<string>net.rearviewofagenius.benzaiten.install-certificate</string>
 	<key>ProgramArguments</key>
 	<array>
 		<string>/usr/bin/security</string>
