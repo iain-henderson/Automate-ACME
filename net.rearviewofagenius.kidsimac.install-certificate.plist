@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>net.rearviewofagenius. kidsimac.install-certificate</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/usr/bin/security</string>
+		<string>import</string>
+		<string>/var/home/admin/.acme.sh/kidsimac.rearviewofagenius.net/kidsimac.rearviewofagenius.net.cer</string>
+		<string>-k</string>
+		<string>/Library/Keychains/System.keychain</string>
+	</array>
+	<key>WatchPaths</key>
+	<array>
+		<string>/var/home/admin/.acme.sh/kidsimac.rearviewofagenius.net/kidsimac.rearviewofagenius.net.cer</string>
+	</array>
+</dict>
+</plist>
