@@ -19,14 +19,9 @@
 	</array>
 	<key>RunAtLoad</key>
 	<true/>
-	<key>StartCalendarInterval</key>
+	<key>StartInterval</key>
 	<array>
-		<dict>
-			<key>Hour</key>
-			<integer>1</integer>
-			<key>Minute</key>
-			<integer>15</integer>
-		</dict>
+		<integer>86400</integer>
 	</array>
 	<key>UserName</key>
 	<string>admin</string>
