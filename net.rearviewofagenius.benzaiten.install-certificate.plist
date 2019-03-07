@@ -8,19 +8,13 @@
 	<array>
 		<string>/usr/bin/security</string>
 		<string>import</string>
-		<string>/var/home/admin/.acme.sh/benzaiten.rearviewofagenius.net/benzaiten.rearviewofagenius.net.pfx</string>
-		<string>-f</string>
-		<string>pkcs12</string>
+		<string>/var/home/admin/.acme.sh/benzaiten.rearviewofagenius.net/benzaiten.rearviewofagenius.net.cer</string>
 		<string>-k</string>
 		<string>/Library/Keychains/System.keychain</string>
-		<string>-P</string>
-		<string>8bf08d4ad42a797fb5f315e760980a2f77a89d5d2ea6a0b49311ce0674952c38</string>
-		<string>-T</string>
-		<string>/Applications/Server.app/Contents/ServerRoot/System/Library/CoreServices/ServerManagerDaemon.bundle/Contents/MacOS/servermgrd</string>
 	</array>
 	<key>WatchPaths</key>
 	<array>
-		<string>/var/home/admin/.acme.sh/benzaiten.rearviewofagenius.net/benzaiten.rearviewofagenius.net.pfx</string>
+		<string>/var/home/admin/.acme.sh/benzaiten.rearviewofagenius.net/benzaiten.rearviewofagenius.net.cer</string>
 	</array>
 </dict>
 </plist>

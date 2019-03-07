@@ -1,0 +1,101 @@
+#!/usr/bin/python
+#
+#                Copyright (c) 2019 Nuance, Inc.
+#                         All rights reserved
+#                    Confidential and Proprietary
+#
+#    Warning:  This product is protected by United States copyright law.
+#              Unauthorized use or duplication of this software, in whole
+#              or in part, is prohibited.
+#
+#      Author: Iain Henderson
+#     Created: Today!
+# Description: Template file for creating Python scripts that export their functionality as modules
+#              Top level scripts should be symbolic links:
+#              <Script Name> -> lib/python/<Script Name>.py
+#
+
+# Import system modules
+import re
+from argparse import ArgumentParser
+from inspect import stack as inspect_stack
+from logging import basicConfig as loggerConfig, getLogger
+from os.path import join as path_join, split as path_split, realpath
+import sys
+
+# Find the Script and Folder
+# Add lib/python to the module path
+script_folder = None
+script_name = __name__
+called_name = script_name
+
+for entry in inspect_stack():
+    if entry[1].startswith('<'):
+        pass
+    elif entry[1].upper().startswith(sys.exec_prefix.upper()):
+        pass
+    else:
+        called_name = path_split(entry[1])[-1]
+        script_folder, script_name = path_split(realpath(entry[1]))
+
+if getattr(sys, 'frozen', False):
+    called_name = path_split(sys.executable)[1]
+    script_folder, script_name = path_split(realpath(sys.executable))
+
+if not script_folder:
+    called_name = path_split(sys.argv[0])[1]
+    script_folder, script_name = path_split(realpath(sys.argv[0]))
+
+sys.path.append(path_join(script_folder, 'lib', 'python'))
+
+# Import local modules
+# These should be included as dependencies in gradle.properties
+
+# Defining Global Variables
+# Define before methods so that the values can be used for as defaults
+# this allows use of basestring WITH python3 compatibility
+try:
+    basestring
+except NameError:
+    basestring = str
+
+
+# Defining Methods and Classes
+def output(message):
+    """Prints without generating exceptions if all output is not consumed"""
+    try:
+        print(message)
+    except IOError:
+        pass
+
+
+# Configure Logging
+loggerConfig(datefmt='%Y-%m-%d %H:%M:%S', format='%(asctime)s %(levelname)8s %(name)s(%(lineno)04d) %(message)s')
+if __name__ == '__main__':
+    logger = getLogger(re.sub(r'\.pyc?$', '', script_name))
+else:
+    logger = getLogger(__name__)
+
+
+# Do actual work
+def main_method():
+    output('Do Work!')
+    return 'work done!'
+
+
+parser = ArgumentParser()
+parser.description = 'Tool to run acme.sh and install the certificate on macOS'
+parser.usage = '%prog [options]'
+parser.add_argument('-v', '--verbose', dest='verbose', action='count', help='Be more verbose with output', default=0)
+parser.add_argument('domains', metavar='DOMAIN')
+
+# parser.add_option_group(directGroup)
+arguments = parser.parse_args()
+
+# Logging levels range from CRITICAL to DEBUG in descending increments of 10 starting at 50
+getLogger().setLevel(30 - arguments.verbose * 10)
+logger.debug('arguments:')
+logger.debug(arguments)
+
+main_method()
+

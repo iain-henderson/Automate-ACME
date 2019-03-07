@@ -3,11 +3,11 @@
 <plist version="1.0">
 <dict>
 	<key>Label</key>
-	<string>net.rearviewofagenius.benzaiten.issue-certificate</string>
+	<string>net.rearviewofagenius.benzaiten.renew-certificate</string>
 	<key>ProgramArguments</key>
 	<array>
 		<string>/var/home/admin/.acme.sh/acme.sh</string>
-		<string>--issue</string>
+		<string>--renew</string>
 		<string>--domain</string>
 		<string>benzaiten.rearviewofagenius.net</string>
 		<string>--domain</string>
