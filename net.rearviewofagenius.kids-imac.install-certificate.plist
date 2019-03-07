@@ -3,18 +3,18 @@
 <plist version="1.0">
 <dict>
 	<key>Label</key>
-	<string>net.rearviewofagenius. kidsimac.install-certificate</string>
+	<string>net.rearviewofagenius. kids-imac.install-certificate</string>
 	<key>ProgramArguments</key>
 	<array>
 		<string>/usr/bin/security</string>
 		<string>import</string>
-		<string>/var/home/admin/.acme.sh/kidsimac.rearviewofagenius.net/kidsimac.rearviewofagenius.net.cer</string>
+		<string>/var/home/admin/.acme.sh/kids-imac.rearviewofagenius.net/kids-imac.rearviewofagenius.net.cer</string>
 		<string>-k</string>
 		<string>/Library/Keychains/System.keychain</string>
 	</array>
 	<key>WatchPaths</key>
 	<array>
-		<string>/var/home/admin/.acme.sh/kidsimac.rearviewofagenius.net/kidsimac.rearviewofagenius.net.cer</string>
+		<string>/var/home/admin/.acme.sh/kids-imac.rearviewofagenius.net/kids-imac.rearviewofagenius.net.cer</string>
 	</array>
 </dict>
 </plist>

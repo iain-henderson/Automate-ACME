@@ -3,13 +3,13 @@
 <plist version="1.0">
 <dict>
 	<key>Label</key>
-	<string>net.rearviewofagenius. kidsimac.renew-certificate</string>
+	<string>net.rearviewofagenius. kids-imac.renew-certificate</string>
 	<key>ProgramArguments</key>
 	<array>
 		<string>/var/home/admin/.acme.sh/acme.sh</string>
 		<string>--renew</string>
 		<string>--domain</string>
-		<string>kidsimac.rearviewofagenius.net</string>
+		<string>kids-imac.rearviewofagenius.net</string>
 		<string>--dns</string>
 		<string>dns_cf</string>
 	</array>
