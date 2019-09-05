@@ -10,8 +10,8 @@
 		<string>--renew</string>
 		<string>--domain</string>
 		<string>benzaiten.rearviewofagenius.net</string>
-		<string>--dns</string>
-		<string>dns_cf</string>
+		<string>--home</string>
+		<string>/var/home/admin</string>
 	</array>
 	<key>RunAtLoad</key>
 	<true/>
