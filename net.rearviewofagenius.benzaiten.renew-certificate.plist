@@ -10,8 +10,8 @@
 		<string>--renew</string>
 		<string>--domain</string>
 		<string>benzaiten.rearviewofagenius.net</string>
-		<string>--home</string>
-		<string>/var/home/admin</string>
+		<string>--renew-hook</string>
+		<string>/usr/bin/security import -k /Library/Keychains/System.keychain</string>
 	</array>
 	<key>RunAtLoad</key>
 	<true/>
