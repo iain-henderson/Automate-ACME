@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>Label</key>
-	<string>net.rearviewofagenius. kids-imac.renew-certificate</string>
+	<string>net.rearviewofagenius.kids-imac.renew-certificate</string>
 	<key>ProgramArguments</key>
 	<array>
 		<string>/var/home/admin/.acme.sh/acme.sh</string>
